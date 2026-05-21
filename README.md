@@ -53,3 +53,23 @@ src/
 - React 19 + Vite 8
 - Recharts for data visualization
 - Google Gemini API for the chat assistant
+
+## Screenshots
+<img width="1918" height="964" alt="Screenshot 1" src="https://github.com/user-attachments/assets/6014f5f9-28b0-4c74-8809-7420e9142d17" />
+
+<img width="1920" height="1283" alt="Screenshot 2" src="https://github.com/user-attachments/assets/7dffac72-1303-4771-9c18-16774ded5c63" />
+
+<img width="1918" height="964" alt="Screenshot 3" src="https://github.com/user-attachments/assets/63cdeaaa-bfba-4068-a90c-a5e869016d52" />
+
+<img width="1909" height="967" alt="Screenshot 4" src="https://github.com/user-attachments/assets/7865fb43-2ef5-49fe-ba1b-3ae3f3b316c0" />
+
+<img width="1919" height="792" alt="Screenshot 5" src="https://github.com/user-attachments/assets/70fba3f7-39b7-4a57-82fe-6365acd533da" />
+
+<img width="1834" height="805" alt="Screenshot 6" src="https://github.com/user-attachments/assets/83e626bb-15b5-480e-85a7-373a8175ae3c" />
+
+
+
+
+
+
+
